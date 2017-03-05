@@ -34,4 +34,5 @@ include $_SERVER['DOCUMENT_ROOT']."/lib/sample.lib.php";
 ?>
 ```
 > So you can move script anywhere in web-project tree without changes.   
+  
 *credit goes to snowyurik*  
