@@ -33,5 +33,5 @@ This is great and all, but a different and better way to call it is:
 include $_SERVER['DOCUMENT_ROOT']."/lib/sample.lib.php";
 ?>
 ```
-> So you can move script anywhere in web-project tree without changes. 
+> So you can move script anywhere in web-project tree without changes.   
 *credit goes to snowyurik*  
